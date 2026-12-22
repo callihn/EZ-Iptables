@@ -1,12 +1,12 @@
-<p align="center"><a href="https://mattsfreedomapps.com/linux/#ez-iptables"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download EZ-Iptables free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/linux/ez-iptables/"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download EZ-Iptables free at MattsFreedomApps.com" width="320"></a></p>
 
 # **EZ-Iptables**
 
 *Created by Matthew Callihan.*
 
-Matt's own work, start to finish — an interactive iptables firewall script for single and multihomed networks.
+An interactive iptables firewall script for single and multihomed networks.
 
-EZ-Iptables is Matt's own — not a collaboration, not somebody else's program with his changes. He wrote it himself. Version 1.3, April 15, 2017, by Matt A. Callihan, BlueMoon Design. The README says it should work as intended in Debian, Mandrake, Redhat, Slackware and SuSe.
+Version 1.3, April 15, 2017, by Matt A. Callihan, BlueMoon Design. The README says it should work as intended in Debian, Mandrake, Redhat, Slackware and SuSe.
 
 ---
 
