@@ -6,7 +6,7 @@
 
 An interactive iptables firewall script for single and multihomed networks.
 
-Version 1.3, April 15, 2017, by Matt A. Callihan, BlueMoon Design. The README says it should work as intended in Debian, Mandrake, Redhat, Slackware and SuSe.
+Version 1.3, April 15, 2017, by Matt A. Callihan. The README says it should work as intended in Debian, Mandrake, Redhat, Slackware and SuSe.
 
 ---
 
