@@ -1,6 +1,6 @@
 <p align="center"><a href="https://mattsfreedomapps.com/linux/ez-iptables/"><img src="https://mattsfreedomapps.com/assets/ez-iptables-icon.png" alt="EZ-Iptables" width="180"></a></p>
 
-<p align="center"><a href="https://mattsfreedomapps.com/linux/ez-iptables/"><img src="https://mattsfreedomapps.com/assets/download-button.png" alt="Download EZ-Iptables free at MattsFreedomApps.com" width="320"></a></p>
+<p align="center"><a href="https://mattsfreedomapps.com/linux/ez-iptables/"><img src="https://mattsfreedomapps.com/assets/download-button-v5.png" alt="Download EZ-Iptables free at MattsFreedomApps.com" width="320"></a></p>
 
 # **EZ-Iptables**
 
