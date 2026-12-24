@@ -45,3 +45,9 @@ If you plan to limit upstream bandwidth to services, the token bucket filter mod
 SHA-256: `879690bcb3f87eaab229b6b6dfa9707ccc7be6be9f55db333461a43e1ec0d03e`
 
 Linux page: [MattsFreedomApps.com/Linux](https://mattsfreedomapps.com/linux/) · Support: [support@mattsfreedomapps.com](mailto:support@mattsfreedomapps.com?subject=EZ-Iptables%20support)
+
+---
+
+© 2026 Matthew L. A. Callihan — Matt's Freedom Apps. All rights reserved except as granted in LICENSE.txt.
+
+Tux by Larry Ewing (lewing@isc.tamu.edu), created with The GIMP.
