@@ -8,7 +8,7 @@
 
 An interactive iptables firewall script for single and multihomed networks.
 
-Version 1.3, April 15, 2017, by Matt A. Callihan. The README says it should work as intended in Debian, Mandrake, Redhat, Slackware and SuSe.
+Version 1.3, April 15, 2017, by Matt A. Callihan. It should work in any distribution that has iptables.
 
 ---
 
@@ -32,7 +32,7 @@ Version 1.3, April 15, 2017, by Matt A. Callihan. The README says it should work
 4. Make it executable: `chmod +x EZ_Iptables`
 5. Run it: `./EZ_Iptables`
 
-If you plan to limit upstream bandwidth to services, the token bucket filter module `sch_tbf` must be loaded in the kernel and `tc` installed (the script defaults to `/sbin/tc`). Warning from the README: if you have compiled modules into the kernel, this script will not work as intended.
+If you plan to limit upstream bandwidth to services, the token bucket filter module `sch_tbf` must be loaded in the kernel and `tc` installed (the script defaults to `/sbin/tc`). Warning: if you have compiled modules into the kernel, this script will not work as intended.
 
 ---
 
