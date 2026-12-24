@@ -1,0 +1,84 @@
+#############################################################################################################################################################
+#
+# THE ACCOMPANYING PROGRAM IS PROVIDED UNDER THE TERMS OF THIS LICENSE ("AGREEMENT"). ANY USE, REPRODUCTION OR DISTRIBUTION OF THE PROGRAM CONSTITUTES
+# RECIPIENT'S ACCEPTANCE OF THIS AGREEMENT.
+#
+# SALE AND OR COMMERCIAL DISTRIBUTION IN SOURCE OR BINARY FORM IS STRICTLY PROHIBITED WITHOUT PRIOR WRITTEN PERMISSION. OTHERWISE:
+#
+# Use and NON-COMMERCIAL DISTRIBUTION in source and binary forms, with or without modification, is permitted provided that the following conditions are met:
+#
+# 1. The source code must retain all copyright notices, this list of conditions and the following disclaimer.
+#
+# 2. Distributions in binary form must reproduce all copyright notices in the same location they are produced in the original version, this list of
+#    conditions, the included LICENSE.txt, the included AuthorsID.txt.bfe and the following disclaimer in the documentation and/or other materials provided
+#    with the distribution.
+#
+# 3. MODIFICATIONS WHICH REDUCE OR REMOVE THE ORIGINAL FUNCTIONALITY OR ABILITY OF THE ORIGINAL PROGRAM ARE STRICTLY PROHIBITED.
+#
+# 4. If you make any modifications to the program you must place your modifications in the public domain or otherwise make them available with out fee or
+#    gratis within thirty (30) days of modification, such as by posting said modifications to usenet or an equivalent medium, or placing the modifications on
+#    a major archive site such as ftp.uu.net, or by allowing the copyright holder to include your modifications in their version of the program. You must
+#    also cause the modified files to carry prominent notices stating that you changed the files, the date of the change and the extent of change.
+#
+# 5. The end-user documentation included with the redistribution, if any, must include the following acknowledgment:
+#
+#    "This product includes software developed by BlueMoon Design (http://bluemoon.ipfox.com/)."
+#
+#    Alternately, this acknowledgment may appear in the program itself provided it is in a prominent location.
+#
+# 6. The name of the copyright holder must not be used to endorse or promote products derived from this program without prior written permission.
+#
+# 7. Products derived from this program may not be called "EZ-Iptables", nor may "Ez-Iptables" appear in their name, without prior written permission.
+#
+# 8. NO WARRANTY:
+#    EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, THE PROGRAM IS PROVIDED ON AN "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, EITHER
+#    EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A
+#    PARTICULAR PURPOSE. Each recipient is solely responsible for determining the appropriateness of using and distributing the program and assumes all risks
+#    associated with its exercise of rights under this agreement, including but not limited to the risks and costs of program errors, compliance with
+#    applicable laws, damage to or loss of data, programs or equipment, and unavailability or interruption of operations.
+#
+# 9. DISCLAIMER OF LIABILITY:
+#    EXCEPT AS EXPRESSLY SET FORTH IN THIS AGREEMENT, NEITHER RECIPIENT NOR ANY CONTRIBUTORS SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+#    SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+#    CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OR DISTRIBUTION OF THE PROGRAM OR THE EXERCISE
+#    OF ANY RIGHTS GRANTED HEREUNDER, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OF LIABILITY OF
+#    INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THIS LIMITATION MAY NOT APPLY TO YOU. In such case you are not authorized or licensed to use this software.
+#    In no event shall a contributors total liability to you for all damages (other than as may be required by applicable law) under this license exceed
+#    five percent of the amount you paid contributor for the program.
+#
+# 10. U.S. GOVERNMENT END USERS:
+#     The Covered Code is a "commercial item," as that term is defined in 48 C.F.R. 2.101 (Oct. 1995), consisting of "commercial computer software" and
+#     "commercial computer software documentation,"../ as such terms are used in 48 C.F.R. 12.212 (Sept. 1995). Consistent with 48 C.F.R. 12.212 and
+#     48 C.F.R. 227.7202-1 through 227.7202-4 (June 1995), all U.S. Government End Users acquire Covered Code with only those rights set forth herein. 
+#
+# 11. GENERAL:
+#     If any provision of this Agreement is invalid or unenforceable under applicable law, it shall not affect the validity or enforceability of the
+#     remainder of the terms of this Agreement, and without further action by the parties hereto, such provision shall be reformed to the minimum
+#     extent necessary to make such provision valid and enforceable.
+#
+#     If recipient institutes patent litigation against a contributor with respect to a patent applicable to software (including a cross-claim or
+#     counterclaim in a lawsuit), then any patent licenses granted by that contributor to such recipient under this agreement shall terminate as
+#     of the date such litigation is filed. in addition, if recipient institutes patent litigation against any entity (including a cross-claim or
+#     counterclaim in a lawsuit) alleging that the program itself (excluding combinations of the program with other software or hardware)
+#     infringes such recipient's patent(s), then such recipient's rights granted under this license shall terminate as of the date such litigation
+#     is filed.
+#
+#     All recipient's rights under this agreement shall terminate if recipient fails to comply with any of the material terms or conditions of this
+#     agreement and does not cure such failure within thirty (30) days of becoming aware of such noncompliance. If all recipient's rights under this
+#     agreement terminate, recipient agrees to cease use and distribution of the program immediately. However, recipient's obligations under this
+#     agreement and any licenses granted by recipient relating to the program shall continue and survive in addition to any modifications to the
+#     program made by the recipient.
+#
+# 12. JURISDICTION, VENUE AND GOVERNING LAW:
+#     Any action or suit relating to this License may be brought only in the courts of a jurisdiction wherein the Licensor resides or in which
+#     Licensor conducts its primary business, and under the laws of that jurisdiction excluding its conflict-of-law provisions. The application of
+#     the United Nations Convention on Contracts for the International Sale of Goods is expressly excluded. Any use of the Original Work outside the
+#     scope of this License or after its termination shall be subject to the requirements and penalties of the U.S. Copyright Act, 17 U.S.C. § 101 et
+#     seq., the equivalent laws of other countries and international treaty. This section shall survive the termination of this License.
+#
+# 13. ATTORNEYS FEES:
+#     In any action to enforce the terms of this License or seeking damages relating thereto, the prevailing party shall be entitled to recover its
+#     costs and expenses, including, without limitation, reasonable attorneys' fees and costs incurred in connection with such action, including any
+#     appeal of such action. This section shall survive the termination of this License.
+# 
+#############################################################################################################################################################
